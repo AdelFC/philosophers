@@ -24,9 +24,6 @@
  */
 static void	philo_take_forks(t_philo *philo)
 {
-	t_table	*table;
-
-	table = philo->table;
 	lock_or_exit(&philo->right_fork->fork);
 	ft_print_status(TAKE_FIRST_FORK, philo);
 	lock_or_exit(&philo->left_fork->fork);
